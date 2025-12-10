@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Register Form</h1>
+            <p>Please register our form for join our event</p>
+            <form action="#" name="register">
+                <div class="group-form">
+                    <label for="text">Username</label>
+                    <input type="text" name="text" id="text" value="" placeholder="Username">
+                </div>
+                <div class="group-form">
+                    <label for="Email">Email</label>
+                    <input type="email" name="email" id="email" value="" placeholder="example@gmail.com">
+                </div>
+                <div class="gender">
+                    <label for="gender">Gender</label>
+                    <div class="row">
+                        <input type="radio" name="gender" id="fimale" value="Fimale">
+                        <label for="fimale">Fimale</label>
+                        <input type="radio" name="gender" id="male" value="Male">
+                        <label for="male">Male</label>
+                        <input type="radio" name="gender" id="other" value="Other">
+                        <label for="other">Other</label>
+                    </div>
+                </div>
+                <div class="interest">
+                    <label for="interest">Interest</label>
+                    <div class="row">
+                        <input type="checkbox" name="sport" id="football" value="football">
+                        <label for="football">Football</label>
+                        <input type="checkbox" name="sport" id="reading-book" value="readingbook">
+                        <label for="reading-book">Reading Book</label>
+                        <input type="checkbox" name="sport" id="coder" value="coder">
+                        <label for="coder">Coder</label>
+                    </div>
+                </div>
+                <div class="btn">
+                    <button id="register">Register Now</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+<script src="./main.js"></script>
+</html>
